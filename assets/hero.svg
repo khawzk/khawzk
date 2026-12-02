@@ -435,12 +435,15 @@
 
   <!-- right stats -->
   <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#ffffff">
-    <text x="930" y="200" font-size="34" font-weight="300">51</text>
-    <text x="932" y="224" font-size="13" fill="#9fb0d0">Public repositories</text>
-    <text x="930" y="292" font-size="34" font-weight="300">IaC</text>
-    <text x="932" y="316" font-size="13" fill="#9fb0d0">Terraform-first, zero click-ops</text>
-    <text x="930" y="384" font-size="34" font-weight="300">AI</text>
-    <text x="932" y="408" font-size="13" fill="#9fb0d0">Only where it beats simpler tools</text>
+    <text x="930" y="196" font-size="11" fill="#d8ff7a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1">01</text>
+    <text x="930" y="224" font-size="30" font-weight="300">Cloud</text>
+    <text x="932" y="248" font-size="13" fill="#9fb0d0">Terraform · Cloudflare · Huawei Cloud</text>
+    <text x="930" y="292" font-size="11" fill="#d8ff7a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1">02</text>
+    <text x="930" y="320" font-size="30" font-weight="300">Data</text>
+    <text x="932" y="344" font-size="13" fill="#9fb0d0">Hadoop · dbt · SQL</text>
+    <text x="930" y="388" font-size="11" fill="#d8ff7a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1">03</text>
+    <text x="930" y="416" font-size="30" font-weight="300">AI</text>
+    <text x="932" y="440" font-size="13" fill="#9fb0d0">Routing · RAG · only when it helps</text>
   </g>
 
   <!-- footer mono line -->
