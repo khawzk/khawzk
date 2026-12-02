@@ -1,5 +1,5 @@
 <!-- ═══════════════════════════════════════════════════════════════
-     khawzk · GitHub Profile — white × lavender
+     khawzk · GitHub Profile — navy × ascii glow
      Lines marked TODO need your real info.
 ═══════════════════════════════════════════════════════════════ -->
 
@@ -7,7 +7,7 @@
 
 <img src="assets/hero.svg" alt="khawzk — Cloud &amp; AI Engineer · cloud first, AI only where it actually helps" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=600&lines=Cloud+infrastructure+that+just+works;Infrastructure+as+code%2C+not+click-ops;AI+only+where+it+actually+helps" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=D8FF7A&center=true&vCenter=true&width=600&lines=Cloud+infrastructure+that+just+works;Infrastructure+as+code%2C+not+click-ops;AI+only+where+it+actually+helps" alt="Typing intro" />
 
 </div>
 
@@ -24,11 +24,11 @@ Cloud engineer at heart. I design and automate **cloud infrastructure** and **da
 > When AI does earn its place, it ships with cost, latency and monitoring in mind.
 
 <a href="https://github.com/khawzk">
-  <img src="https://github-readme-stats.vercel.app/api?username=khawzk&show_icons=true&hide=contribs&rank_icon=github&include_all_commits=true&card_width=200&bg_color=ffffff&title_color=7c3aed&text_color=3b2a63&icon_color=a78bfa&ring_color=8b5cf6&border_color=e4dcff" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=khawzk&show_icons=true&hide=contribs&rank_icon=github&include_all_commits=true&card_width=200&bg_color=0f2550&title_color=ffffff&text_color=9fb0d0&icon_color=d8ff7a&ring_color=d8ff7a&border_color=1b3a6b" alt="GitHub Stats" />
 </a>
 
 <a href="https://github.com/khawzk">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khawzk&hide=html,css&langs_count=8&layout=compact&card_width=300&bg_color=ffffff&title_color=7c3aed&text_color=3b2a63&icon_color=a78bfa&border_color=e4dcff" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khawzk&hide=html,css&langs_count=8&layout=compact&card_width=300&bg_color=0f2550&title_color=ffffff&text_color=9fb0d0&icon_color=d8ff7a&border_color=1b3a6b" alt="Top Languages" />
 </a>
 
 </div>
@@ -127,7 +127,7 @@ Android apps in Kotlin and REST backends with Spring and MongoDB, plus the APIs 
 <!-- TODO: replace the # links with your real profiles, delete the ones you don't use -->
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khawzk)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mark-khaw/)
-[![Website](https://img.shields.io/badge/Website-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://khawzk.github.io)
+[![Website](https://img.shields.io/badge/Website-0F2550?style=for-the-badge&logo=githubpages&logoColor=white)](https://khawzk.github.io)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zhe991023@gmail.com)
 
 </div>
@@ -140,6 +140,6 @@ Android apps in Kotlin and REST backends with Spring and MongoDB, plus the APIs 
 >
 > *Solid cloud first. AI only where it earns its place.*
 
-<img src="https://komarev.com/ghpvc/?username=khawzk&color=a78bfa&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=khawzk&color=0f2550&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
